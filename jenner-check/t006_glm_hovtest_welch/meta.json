@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_glm_hovtest_welch",
+  "source_file": "red.sas",
+  "source_blob_sha": "6b52becaf410510d8a0b53b1962194870c4a0558",
+  "source_commit": "5c914d2478582b6f7ee57dd020231dd5bc8c36e1",
+  "notes": "Two PROC GLM blocks (HOVTEST=BF WELCH, then TUKEY CLDIFF) on VitD by sunexp, taken from red.sas. Original read module8.fibroid from a local LIBNAME (a coursework dataset, source not confirmed public/de-identified), so a small synthetic mock dataset with matching column shape (sunexp, VitD) replaces the external library. GLM/HOVTEST/WELCH/TUKEY logic unchanged from source."
+}

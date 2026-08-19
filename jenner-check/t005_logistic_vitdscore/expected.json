@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T09:58:00Z",
+  "_captured_run_id": "r_1a44403424d84c15b55aaaad71622601",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Fibroid1 (20 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 3 variables",
+    "NOTE: PROC LOGISTIC data=Fibroid1"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

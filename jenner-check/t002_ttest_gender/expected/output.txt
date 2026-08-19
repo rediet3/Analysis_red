@@ -1,0 +1,26 @@
+                          The TTEST Procedure                          
+                            Variable:  PNR                             
+
+GENDER             N       Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  ---------  --------  --------  --------  --------
+Female             7   207.2857   11.3389    4.2857  190.0000  225.0000
+Male               7   610.0000   13.9044    5.2554  589.0000  630.0000
+Diff (1-2)            -402.7143                                        
+
+GENDER      Lower CL Mean       Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  ---------  -------------  ----------------  --------  ----------------
+Female           196.7989   207.2857       217.7725            7.3067   11.3389           24.9691
+Male             597.1405   610.0000       622.8595            8.9599   13.9044           30.6185
+Diff (1-2)      -417.4895  -402.7143      -387.9390            9.0975   12.6867           20.9424
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            12    -59.39    <.0001
+Satterthwaite  Unequal        11.5    -59.39    <.0001
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.50    0.6328
+

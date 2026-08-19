@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T09:45:00Z",
+  "_captured_run_id": "r_d210809ccdc141e3b8154c1a3f58b8f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote AGEGROUPS (25 rows, 2 columns).",
+    "NOTE: PROC GLM data=AGEGROUPS",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_univariate_qqplot",
+  "source_file": "Analysis 1.sas",
+  "source_blob_sha": "4cee298a809a810920b07db42d002ce95f52a8a4",
+  "source_commit": "5c914d2478582b6f7ee57dd020231dd5bc8c36e1",
+  "notes": "PROC UNIVARIATE with QQPLOT on PNR, taken from the normality-check block of Analysis 1.sas. Original read AIDSVU.PREPAGE from a local LIBNAME; AIDSVu publishes county/state aggregate HIV surveillance data (not patient-level), so a small mock age-group prevalence-rate table with matching column shape (AGE_GROUP, PNR) replaces the external library. The original also had a stray unterminated comment fragment ('For AGEGROUP;') that is not valid SAS as a bare statement -- folded into the surrounding comment for this bundle; not filed as a Jenner bug since it is the source script's own malformed comment, not documented SAS."
+}

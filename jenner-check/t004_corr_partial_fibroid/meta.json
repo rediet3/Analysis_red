@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_partial_fibroid",
+  "source_file": "red.sas",
+  "source_blob_sha": "6b52becaf410510d8a0b53b1962194870c4a0558",
+  "source_commit": "5c914d2478582b6f7ee57dd020231dd5bc8c36e1",
+  "notes": "PROC CORR (plain and PARTIAL controlling for age) on VitD/FPG, taken from the opening block of red.sas. Original read module8.fibroid from a local LIBNAME (a coursework dataset, source not confirmed public/de-identified), so a small synthetic mock dataset with matching column shape (VitD, FPG, Age) replaces the external library. CORR/PARTIAL logic unchanged from source."
+}
