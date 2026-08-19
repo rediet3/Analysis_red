@@ -1,0 +1,56 @@
+                                                The UNIVARIATE Procedure
+                                                     Variable:  PNR
+
+                                                        Moments
+
+N                                 25    Sum Weights                       25
+Mean                      388.320000    Sum Observations         9708.000000
+Std Deviation             112.356471    Variance                12623.976667
+Skewness                   -0.308464    Kurtosis                   -1.457331
+Uncorrected SS        4072786.000000    Corrected SS           302975.440000
+Coeff Variation            28.933990    Std Error Mean             22.471294
+
+           Basic Statistical Measures            
+
+Location              Variability                
+--------  ----------  -------------  ------------
+Mean      388.320000  Std Deviation    112.356471
+Median    410.000000  Variance       12623.976667
+Mode               .  Range            347.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      198.000000
+1%          198.000000
+5%          210.000000
+10%         233.000000
+25% Q1      295.000000
+50% Median  410.000000
+75% Q3      490.000000
+90%         511.000000
+95%         520.000000
+99%         545.000000
+100% Max    545.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+198.000000         3  501.000000        20
+210.000000         1  502.000000        15
+233.000000         5  511.000000        14
+245.000000         2  520.000000        11
+260.000000         4  545.000000        13
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.28071    Pr > |t|    <.0001
+                                    Sign           M      12.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     162.5    Pr >= |S|   <.0001
+

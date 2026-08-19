@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_genmod_poisson_lsmeans",
+  "source_file": "red.sas",
+  "source_blob_sha": "6b52becaf410510d8a0b53b1962194870c4a0558",
+  "source_commit": "5c914d2478582b6f7ee57dd020231dd5bc8c36e1",
+  "notes": "PROC GENMOD (poisson/log) with LSMEANS ILINK CL, modeling LOT by treatment, taken from the first GENMOD block of red.sas. Original read module8.ulcer from a local LIBNAME (a coursework dataset, source not confirmed public/de-identified), so a small synthetic mock count dataset with matching column shape (treatment, LOT) replaces the external library. GENMOD/LSMEANS logic unchanged from source."
+}

@@ -1,0 +1,38 @@
+                    The CORR Procedure
+                          2 Variables:    VitD   FPG
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+VitD            15  21.06667   6.71317   316.00000  11.00000   33.00000
+FPG             15  94.26667   8.48079  1414.00000  84.00000  110.00000
+   Pearson Correlation Coefficients, N = 15
+          Prob > |r| under H0: Rho=0
+                VitD       FPG
+--------  --------  --------
+VitD       1.00000  -0.93878
+              .       <.0001
+FPG       -0.93878   1.00000
+            <.0001      .
+                    The CORR Procedure
+                          2 Variables:    VitD   FPG
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+VitD            15  21.06667   6.71317   316.00000  11.00000   33.00000
+FPG             15  94.26667   8.48079  1414.00000  84.00000  110.00000
+   Pearson Correlation Coefficients, N = 15
+          Prob > |r| under H0: Rho=0
+                VitD       FPG
+--------  --------  --------
+VitD       1.00000  -0.93878
+              .       <.0001
+FPG       -0.93878   1.00000
+            <.0001      .
+   Partial Correlation Coefficients (controlling for Age), N = 15
+          Prob > |r| under H0: Rho=0
+                VitD       FPG
+--------  --------  --------
+VitD       1.00000  -0.82653
+              .       0.0003
+FPG       -0.82653   1.00000
+            0.0003      .

@@ -1,0 +1,39 @@
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable            LOT
+Distribution             poisson
+Link Function                log
+Number of Observations        15
+
+       Analysis of Maximum Likelihood Parameter Estimates        
+
+Parameter         DF  Estimate  Std Error  Chi-Square  Pr > ChiSq
+----------  --------  --------  ---------  ----------  ----------
+Intercept          1    0.5878     0.3333      3.1095      0.0778
+treatmentA         1    0.6360     0.4122      2.3802      0.1229
+treatmentB         1    1.4137     0.3717     14.4677      0.0001
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+Deviance                        12    3.7872    0.3156
+Scaled Deviance                 12    3.7872    0.3156
+Pearson Chi-Square              12    3.7877    0.3156
+Scaled Pearson X2               12    3.7877    0.3156
+Log Likelihood                       37.1490          
+Full Log Likelihood                 -25.3072          
+AIC (smaller is better)              56.6145          
+AICC (smaller is better)             58.7963          
+BIC (smaller is better)              58.7386          
+
+                                                 Least Squares Means                                                  
+
+Effect     Level     Estimate  Std Error  Chi-Square  Pr > ChiSq     Lower     Upper      Mean  Lower Mean  Upper Mean
+---------  --------  --------  ---------  ----------  ----------  --------  --------  --------  ----------  ----------
+treatment  A           1.2238     0.2425     25.4597      <.0001    0.7484    1.6991    3.4000      2.1136      5.4692
+treatment  B           2.0015     0.1644    148.2191      <.0001    1.6793    2.3237    7.4000      5.3616     10.2134
+treatment  C           0.5878     0.3333      3.1095      0.0778   -0.0655    1.2411    1.8000      0.9366      3.4594

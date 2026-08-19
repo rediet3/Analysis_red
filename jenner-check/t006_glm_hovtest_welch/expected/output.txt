@@ -1,0 +1,111 @@
+         The GLM Procedure         
+      Class Level Information      
+
+Class       Levels  Values         
+--------  --------  ---------------
+sunexp           3  high low medium
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+                            The GLM Procedure                             
+                         Dependent Variable: vitd                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       740.13333    370.06667    112.14    <.0001
+Error                  12        39.60000      3.30000                    
+Corrected Total        14       779.73333                                 
+
+R-Square  Coeff Var  Root MSE  VitD Mean
+--------  ---------  --------  ---------
+0.949213    8.46238  1.816590  21.466667
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sunexp           2  740.13333    370.06667    112.14    <.0001
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sunexp           2    740.13333    370.06667    112.14    <.0001
+
+       Means for Effect: sunexp       
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+high      30.20000   1.92354         5
+low       13.00000   1.58114         5
+medium    21.20000   1.92354         5
+
+Brown and Forsythe's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   0.0606    0.9415
+
+  Welch's ANOVA   
+
+ F Value    Pr > F
+--------  --------
+110.7438    <.0001
+
+         The GLM Procedure         
+      Class Level Information      
+
+Class       Levels  Values         
+--------  --------  ---------------
+sunexp           3  high low medium
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+                            The GLM Procedure                             
+                         Dependent Variable: vitd                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       740.13333    370.06667    112.14    <.0001
+Error                  12        39.60000      3.30000                    
+Corrected Total        14       779.73333                                 
+
+R-Square  Coeff Var  Root MSE  VitD Mean
+--------  ---------  --------  ---------
+0.949213    8.46238  1.816590  21.466667
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sunexp           2  740.13333    370.06667    112.14    <.0001
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sunexp           2    740.13333    370.06667    112.14    <.0001
+
+       Means for Effect: sunexp       
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+high      30.20000   1.92354         5
+low       13.00000   1.58114         5
+medium    21.20000   1.92354         5
+
+Tukey's Studentized Range (HSD) Test for VitD
+
+                                             
+-----------------------------------  --------
+Alpha                                    0.05
+Error Degrees of Freedom                   12
+Error Mean Square                    3.300000
+Critical Value of Studentized Range   3.77293
+Minimum Significant Difference         3.0651
+
+                  Comparisons significant at the 0.05 level are indicated by ***.                  
+
+sunexp Comparison  Difference Between Means  Simultaneous 95% Confidence Limits                    
+-----------------  ------------------------  ----------------------------------  --------  --------
+high - low                          17.2000                             14.1349   20.2651  ***     
+low - high                         -17.2000                            -20.2651  -14.1349  ***     
+high - medium                        9.0000                              5.9349   12.0651  ***     
+medium - high                       -9.0000                            -12.0651   -5.9349  ***     
+low - medium                        -8.2000                            -11.2651   -5.1349  ***     
+medium - low                         8.2000                              5.1349   11.2651  ***     
+
